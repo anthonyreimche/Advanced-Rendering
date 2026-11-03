@@ -23,7 +23,7 @@
 // never changes them. Pulling Highlights down still blends the core
 // recovery in, in proportion to the slider. Older cores ignore the flag.
 //
-// Output color management stays in the core: it converts the returned sRGB
+// Output colour management stays in the core: it converts the returned sRGB
 // display encoding once, at the very end, for the selected output space
 // (Display-P3 / Adobe RGB / ProPhoto exports + matching ICC). Transforms must
 // NOT bake their own output-space handling in here.
@@ -224,7 +224,7 @@ export function activate(api: SafelightAPI): void {
     id: "rendering.pbr-neutral",
     name: "PBR Neutral",
     description:
-      "Khronos PBR Neutral: hue-preserving, color-faithful below the knee with a gentle desaturating highlight shoulder.",
+      "Khronos PBR Neutral: hue-preserving, colour-faithful below the knee with a gentle desaturating highlight shoulder.",
     glsl: PBR_NEUTRAL_GLSL,
     skipBaseCurve: true,
     skipToneShoulder: true,
