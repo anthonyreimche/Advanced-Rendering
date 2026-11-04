@@ -128,7 +128,7 @@ function d(e) {
   }), e.registerPipeline({
     id: "rendering.pbr-neutral",
     name: "PBR Neutral",
-    description: "Khronos PBR Neutral: hue-preserving, color-faithful below the knee with a gentle desaturating highlight shoulder.",
+    description: "Khronos PBR Neutral: hue-preserving, colour-faithful below the knee with a gentle desaturating highlight shoulder.",
     glsl: o,
     skipBaseCurve: !0,
     skipToneShoulder: !0
