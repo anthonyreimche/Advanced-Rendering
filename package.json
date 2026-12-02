@@ -1,7 +1,7 @@
 {
   "name": "safelight-advanced-rendering",
-  "version": "1.2.1",
-  "description": "Advanced Rendering extension for SafeLight — AgX, ACES, Hable, PBR Neutral and more.",
+  "version": "1.2.2",
+  "description": "Advanced Rendering extension for Safelight — AgX, ACES, Hable, PBR Neutral and more.",
   "type": "module",
   "scripts": {
     "build": "vite build",
