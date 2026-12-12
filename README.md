@@ -37,6 +37,10 @@ The anchor scales the light going into each transform, so switching between them
 
 Photos that already use these transforms change with the anchor in Develop and export. Their Library and Filmstrip thumbnails keep the old brightness until the photo is edited again.
 
+## Languages
+
+From 1.3.0, on Safelight 3.2.11 or newer, the transforms' names and descriptions and Preferences ▸ Extensions ▸ Advanced Rendering follow Safelight's language: English, French, German, Simplified Chinese and Traditional Chinese. The translations are in `locales/`, keyed by the English text. Transforms named after their authors or standards (AgX, ACES, Hable, Reinhard, PBR Neutral) keep their names.
+
 ## Installation
 
 Search for **Advanced Rendering** in Safelight's Extensions panel, or paste the repo URL there. Safelight installs the zip attached to the repo's latest GitHub Release.
@@ -55,7 +59,7 @@ To try a change in the app, install **Developer Tools** from the Extensions stor
 
 ## Release
 
-`.github/workflows/release.yml` publishes a GitHub Release when you push a tag such as `v1.2.2`. Set the same version in `safelight.json`, `package.json` and `package-lock.json`, then push the tag. The workflow builds the extension, checks that the tag matches `safelight.json` and attaches a zip of `safelight.json`, `dist/`, `README.md` and `LICENSE`. Safelight installs and updates from that zip.
+`.github/workflows/release.yml` publishes a GitHub Release when you push a tag such as `v1.2.2`. Set the same version in `safelight.json`, `package.json` and `package-lock.json`, then push the tag. The workflow builds the extension, checks that the tag matches `safelight.json` and attaches a zip of `safelight.json`, `dist/`, `locales/`, `README.md` and `LICENSE`. Safelight installs and updates from that zip.
 
 ## How it works
 

@@ -2,10 +2,13 @@
 	"id": "advanced-rendering",
 	"categories": ["Looks"],
 	"name": "Advanced Rendering",
-	"version": "1.2.2",
-	"minAppVersion": "2.5.0",
+	"version": "1.3.0",
+	"minAppVersion": "3.2.11",
 	"description": "Selectable display transforms — AgX, ACES, Hable, PBR Neutral and more — picked per photo from the display transform menu in Develop's bottom bar, with the default set in Preferences ▸ Rendering.",
 	"license": "MIT",
 	"author": "Anthony Reimche",
-	"main": "dist/index.js"
+	"main": "dist/index.js",
+	"languages": {
+		"available": ["fr", "de", "zh-Hans", "zh-Hant"]
+	}
 }
